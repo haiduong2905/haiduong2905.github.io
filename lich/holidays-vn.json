@@ -9,19 +9,6 @@
       "tetOffsets": [-2, -1, 0, 1, 2],
       "quocKhanhAdjacent": "2027-09-03",
       "extraHolidays": []
-    },
-    "2028": {
-      "official": true,
-      "source": "Thông báo .../TB-BNV ngày .../10/2027",
-      "tetOffsets": [-1, 0, 1, 2, 3],
-      "quocKhanhAdjacent": "2028-09-01",
-      "extraHolidays": [
-        {
-          "date": "2028-05-02",
-          "name": "Nghỉ hoán đổi dịp 30/4 - 01/5",
-          "note": "Theo thông báo hoán đổi ngày làm việc của Chính phủ."
-        }
-      ]
     }
   }
 }
