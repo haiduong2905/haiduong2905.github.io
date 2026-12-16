@@ -67,7 +67,7 @@
       <section id="vi">
         <h1>Chính sách Quyền riêng tư — Lịch — Sổ Giỗ &amp; Lịch Âm</h1>
         <p class="meta">
-          Mã gói ứng dụng: <code>vn.lichgiadinh.amlich</code> · Cập nhật lần cuối: 11/12/2026
+          Mã gói ứng dụng: <code>vn.lichgiadinh.amlich</code> · Cập nhật lần cuối: 16/12/2026
         </p>
 
         <div class="box">
@@ -97,6 +97,10 @@
             <tr>
               <td><code>RECORD_AUDIO</code> (Microphone)</td>
               <td>Chỉ sử dụng khi bạn chủ động nhấn nút nhập liệu bằng giọng nói. Âm thanh không được lưu trữ hay gửi về máy chủ của chúng tôi.</td>
+            </tr>
+            <tr>
+              <td><code>ACCESS_COARSE_LOCATION</code> / <code>ACCESS_FINE_LOCATION</code> (Vị trí)</td>
+              <td>Tùy chọn, chỉ sử dụng khi bạn chủ động yêu cầu xem dự báo thời tiết theo vị trí hiện tại. Tọa độ chỉ được gửi tạm thời tới dịch vụ thời tiết (Open-Meteo, BigDataCloud) để tra cứu thời tiết và tên khu vực, không lưu trữ trên máy chủ của chúng tôi.</td>
             </tr>
             <tr>
               <td><code>POST_NOTIFICATIONS</code> / <code>VIBRATE</code></td>
@@ -129,7 +133,7 @@
       <section id="en">
         <h1>Privacy Policy — Lịch — Sổ Giỗ &amp; Lịch Âm</h1>
         <p class="meta">
-          Package ID: <code>vn.lichgiadinh.amlich</code> · Last updated: December 11, 2026
+          Package ID: <code>vn.lichgiadinh.amlich</code> · Last updated: December 16, 2026
         </p>
 
         <div class="box">
@@ -147,6 +151,7 @@
         <ul>
           <li><strong>Internet &amp; Network State:</strong> required for Google AdMob, Google Play Billing, and external sharing links.</li>
           <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> used only when you explicitly trigger voice input. Audio is not recorded or stored on our servers.</li>
+          <li><strong>Location (<code>ACCESS_COARSE_LOCATION</code> / <code>ACCESS_FINE_LOCATION</code>):</strong> optional, used only when you explicitly request local weather forecast. Coordinates are sent ephemerally to weather/geocoding APIs (Open-Meteo, BigDataCloud) and are not stored on our servers.</li>
           <li><strong>Notifications &amp; Vibration:</strong> used to deliver local reminders for lunar dates and family anniversaries.</li>
           <li><strong>Advertising ID (<code>AD_ID</code>):</strong> used by Google AdMob to serve and measure ads.</li>
         </ul>
