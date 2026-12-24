@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TM Game — Legal &amp; Privacy Hub</title>
-  <meta name="description" content="Trang chính thức về Chính sách quyền riêng tư và Hướng dẫn xóa tài khoản cho ứng dụng TM Game (com.gamehub.react)." />
+  <title>TITMIT Game | Trò chơi và hỗ trợ / Games and Support</title>
+  <meta name="description" content="Google Play, chính sách quyền riêng tư và email hỗ trợ cho các trò chơi của TITMIT Game. Thông tin quyền riêng tư và xóa tài khoản TM Game." />
   <style>
     :root {
       --bg: #f0f7ff;
@@ -67,7 +67,7 @@
     }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
       gap: 16px;
       margin-bottom: 22px;
     }
@@ -82,7 +82,7 @@
       justify-content: space-between;
       gap: 16px;
     }
-    .card h2 {
+    .card h3 {
       margin: 0 0 8px;
       font-size: 19px;
     }
@@ -104,7 +104,7 @@
     }
     .btn:hover { transform: translateY(-1px); opacity: 0.94; }
     .btn-primary {
-      background: var(--accent);
+      background: var(--accent-dark);
       color: #ffffff;
     }
     .btn-danger {
@@ -137,23 +137,69 @@
       font-size: 13px;
       color: #0f172a;
     }
+    .section-title { margin: 0 0 12px; font-size: 22px; }
+    .section-intro { color: var(--muted); margin: 0 0 12px; }
+    .links { margin: 0; padding-left: 20px; }
+    .links li + li { margin-top: 8px; }
+    .links a { color: var(--accent-dark); }
+    a:focus-visible { outline: 2px solid var(--accent-dark); outline-offset: 3px; }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+      border: 0;
+    }
   </style>
 </head>
 <body>
   <main>
-    <section class="hero">
-      <div class="badge">Official Legal Center</div>
-      <h1>TM Game</h1>
-      <p class="subtitle">
-        Trung tâm Chính sách Quyền riêng tư &amp; Quản lý dữ liệu người dùng chính thức cho ứng dụng <strong>TM Game</strong> (<code>com.gamehub.react</code>).<br />
-        Official Privacy Policy &amp; User Data Management Center for <strong>TM Game</strong>.
-      </p>
+    <header class="hero">
+      <div class="badge">TITMIT Game</div>
+      <h1>Trò chơi và hỗ trợ / Games and Support</h1>
+      <p class="subtitle">Chọn trò chơi để mở Google Play, xem chính sách quyền riêng tư hoặc gửi email hỗ trợ.</p>
+      <p class="subtitle" lang="en">Choose a game to find its Google Play listing, privacy policy, or support email.</p>
+    </header>
+    <section aria-labelledby="games">
+      <h2 id="games" class="section-title">Trò chơi trên Google Play / Games on Google Play</h2>
+      <div class="grid">
+      <article class="card">
+        <h3>Clay Stack &amp; Squish</h3>
+        <ul class="links">
+          <li><a href="https://play.google.com/store/apps/details?id=com.claystack.squish">Google Play<span class="sr-only">: Clay Stack &amp; Squish</span></a></li>
+          <li><a href="./clay-stack-squish-privacy.html">Chính sách quyền riêng tư / Privacy Policy<span class="sr-only">: Clay Stack &amp; Squish</span></a></li>
+          <li><a href="mailto:haiduong2905@gmail.com?subject=Clay%20Stack%20%26%20Squish%20-%20Support">Email hỗ trợ / Support email<span class="sr-only">: Clay Stack &amp; Squish</span></a></li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Facet Chorus</h3>
+        <ul class="links">
+          <li><a href="https://play.google.com/store/apps/details?id=com.facetchorus.game">Google Play<span class="sr-only">: Facet Chorus</span></a></li>
+          <li><a href="https://sites.google.com/view/privacy-policy-facet-chorus">Chính sách quyền riêng tư / Privacy Policy<span class="sr-only">: Facet Chorus</span></a></li>
+          <li><a href="mailto:haiduong2905@gmail.com?subject=Facet%20Chorus%20-%20Support">Email hỗ trợ / Support email<span class="sr-only">: Facet Chorus</span></a></li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Shadow Hunt</h3>
+        <ul class="links">
+          <li><a href="https://play.google.com/store/apps/details?id=com.shadowhunt.stealthgame">Google Play<span class="sr-only">: Shadow Hunt</span></a></li>
+          <li><a href="https://sites.google.com/view/privacy-policy-shadow-hunt">Chính sách quyền riêng tư / Privacy Policy<span class="sr-only">: Shadow Hunt</span></a></li>
+          <li><a href="mailto:haiduong2905@gmail.com?subject=Shadow%20Hunt%20-%20Support">Email hỗ trợ / Support email<span class="sr-only">: Shadow Hunt</span></a></li>
+        </ul>
+      </article>
+      </div>
     </section>
-
-    <section class="grid">
+    <section aria-labelledby="tm-game">
+      <h2 id="tm-game" class="section-title">TM Game</h2>
+      <p class="section-intro">Các liên kết dưới đây chỉ dành cho ứng dụng TM Game (<code>com.gamehub.react</code>).</p>
+      <div class="grid">
       <article class="card">
         <div>
-          <h2>Chính sách Quyền riêng tư / Privacy Policy</h2>
+          <h3>Chính sách Quyền riêng tư / Privacy Policy</h3>
           <p>
             Thông tin chi tiết về dữ liệu thu thập, Firebase, Google AdMob (Advertising ID), Google Play Billing và quyền bảo vệ dữ liệu của người chơi.
           </p>
@@ -163,17 +209,17 @@
 
       <article class="card">
         <div>
-          <h2>Xóa tài khoản &amp; Dữ liệu / Account Deletion</h2>
+          <h3>Xóa tài khoản &amp; Dữ liệu / Account Deletion</h3>
           <p>
             Hướng dẫn tự xóa vĩnh viễn tài khoản và toàn bộ dấu vết dữ liệu ngay trong ứng dụng TM Game hoặc gửi yêu cầu qua email hỗ trợ.
           </p>
         </div>
         <a class="btn btn-danger" href="./tm-game-delete-account.html">Hướng dẫn xóa tài khoản →</a>
       </article>
+      </div>
     </section>
 
     <footer class="meta">
-      <span><strong>Nhà phát triển / Developer:</strong> TM Game (haiduong2905)</span>
       <span><strong>Hỗ trợ / Support:</strong> <a href="mailto:haiduong2905@gmail.com">haiduong2905@gmail.com</a></span>
     </footer>
   </main>
